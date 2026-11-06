@@ -4,8 +4,7 @@
 <meta charset="UTF-8">
 <meta name="viewport" content="width=device-width, initial-scale=1.0">
 <title>English Level Test — CEFR</title>
-<link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600;700&family=Playfair+Display:ital,wght@0,700;1,600&display=swap" rel="stylesheet">
-<script src="https://cdnjs.cloudflare.com/ajax/libs/Chart.js/4.4.1/chart.umd.js"></script>
+<meta name="theme-color" content="#0a0a0f">
 <style>
 :root{
   --bg:#0a0a0f;--bg2:#12121a;--bg3:#1a1a26;--bg4:#22223a;
@@ -16,7 +15,7 @@
   --red:#ff5c7a;--red-bg:rgba(255,92,122,0.1);--red-br:rgba(255,92,122,0.3);
 }
 *{box-sizing:border-box;margin:0;padding:0}
-body{font-family:'Inter',sans-serif;background:var(--bg);color:var(--text);min-height:100vh;line-height:1.6}
+body{font-family:-apple-system,BlinkMacSystemFont,'Segoe UI',Roboto,system-ui,sans-serif;background:var(--bg);color:var(--text);min-height:100vh;line-height:1.6}
 .shell{max-width:820px;margin:0 auto;padding:0 1.5rem 5rem}
 .page{display:none;animation:fu .35s ease both;padding-top:1.5rem}
 .page.on{display:block}
@@ -25,7 +24,7 @@ body{font-family:'Inter',sans-serif;background:var(--bg);color:var(--text);min-h
 /* ── TOP NAV BAR (always visible) ── */
 .topbar{display:flex;align-items:center;justify-content:space-between;padding:1rem 0;border-bottom:1px solid var(--border);margin-bottom:1.5rem;position:sticky;top:0;background:var(--bg);z-index:10}
 .topbar-left{display:flex;align-items:center;gap:12px}
-.btn-back{display:flex;align-items:center;gap:6px;padding:7px 14px;background:transparent;border:1px solid var(--border2);border-radius:8px;color:var(--muted);font-family:'Inter',sans-serif;font-size:.78rem;font-weight:500;cursor:pointer;transition:all .15s}
+.btn-back{display:flex;align-items:center;gap:6px;padding:7px 14px;background:transparent;border:1px solid var(--border2);border-radius:8px;color:var(--muted);font-family:-apple-system,BlinkMacSystemFont,'Segoe UI',Roboto,system-ui,sans-serif;font-size:.78rem;font-weight:500;cursor:pointer;transition:all .15s}
 .btn-back:hover{border-color:var(--border3);color:var(--text);background:var(--bg3)}
 .btn-back svg{width:14px;height:14px;fill:none;stroke:currentColor;stroke-width:2}
 .topbar-title{font-size:.82rem;font-weight:500;color:var(--muted)}
@@ -33,7 +32,7 @@ body{font-family:'Inter',sans-serif;background:var(--bg);color:var(--text);min-h
 
 /* ── START ── */
 .hero{text-align:center;padding:2rem 0 1.75rem}
-.hero h1{font-family:'Playfair Display',serif;font-size:clamp(2rem,5vw,3.2rem);font-weight:700;line-height:1.1;margin-bottom:.5rem}
+.hero h1{font-family:Georgia,'Times New Roman',serif;font-size:clamp(2rem,5vw,3.2rem);font-weight:700;line-height:1.1;margin-bottom:.5rem}
 .hero h1 em{color:var(--gold);font-style:italic}
 .hero p{font-size:.95rem;color:var(--muted);max-width:420px;margin:0 auto}
 .sel-label{font-size:.7rem;font-weight:600;letter-spacing:.12em;text-transform:uppercase;color:var(--muted);text-align:center;margin-bottom:.85rem}
@@ -60,7 +59,7 @@ body{font-family:'Inter',sans-serif;background:var(--bg);color:var(--text);min-h
 .start-actions{border:1px solid var(--border2);border-radius:16px;padding:1.5rem;margin-bottom:1.5rem}
 .start-actions-title{font-size:.7rem;font-weight:600;letter-spacing:.1em;text-transform:uppercase;color:var(--muted);text-align:center;margin-bottom:1.1rem}
 .action-btns{display:grid;grid-template-columns:1fr 1fr;gap:10px}
-.action-btn{display:flex;flex-direction:column;align-items:center;gap:8px;padding:1.1rem 1rem;border-radius:12px;border:1px solid var(--border2);background:var(--bg3);cursor:pointer;transition:all .2s;font-family:'Inter',sans-serif;opacity:.45;pointer-events:none}
+.action-btn{display:flex;flex-direction:column;align-items:center;gap:8px;padding:1.1rem 1rem;border-radius:12px;border:1px solid var(--border2);background:var(--bg3);cursor:pointer;transition:all .2s;font-family:-apple-system,BlinkMacSystemFont,'Segoe UI',Roboto,system-ui,sans-serif;opacity:.45;pointer-events:none}
 .action-btn.rdy{opacity:1;pointer-events:auto}
 .action-btn.rdy:hover{border-color:var(--border3);background:var(--bg4);transform:translateY(-2px)}
 .action-btn.primary.rdy{background:var(--gold);border-color:var(--gold)}
@@ -83,9 +82,9 @@ body{font-family:'Inter',sans-serif;background:var(--bg);color:var(--text);min-h
 .q-lv{font-size:.85rem;font-weight:600}
 .q-pts{font-size:.95rem;font-weight:700;color:var(--gold)}
 .qtag{display:inline-block;padding:3px 12px;border-radius:5px;font-size:.68rem;font-weight:700;letter-spacing:.08em;text-transform:uppercase;margin-bottom:.75rem}
-.qtext{font-family:'Playfair Display',serif;font-size:1.2rem;line-height:1.45;color:var(--text);margin-bottom:1.1rem}
+.qtext{font-family:Georgia,'Times New Roman',serif;font-size:1.2rem;line-height:1.45;color:var(--text);margin-bottom:1.1rem}
 .opts{display:flex;flex-direction:column;gap:7px;margin-bottom:.9rem}
-.opt{padding:11px 15px;background:var(--bg2);border:1px solid var(--border2);border-radius:9px;color:var(--text);font-family:'Inter',sans-serif;font-size:.87rem;text-align:left;cursor:pointer;transition:all .15s;line-height:1.4}
+.opt{padding:11px 15px;background:var(--bg2);border:1px solid var(--border2);border-radius:9px;color:var(--text);font-family:-apple-system,BlinkMacSystemFont,'Segoe UI',Roboto,system-ui,sans-serif;font-size:.87rem;text-align:left;cursor:pointer;transition:all .15s;line-height:1.4}
 .opt:hover:not(:disabled){border-color:var(--border3);background:var(--bg3)}
 .opt.correct{border-color:var(--green);background:var(--green-bg);color:#6ee7b7}
 .opt.wrong{border-color:var(--red);background:var(--red-bg);color:#fca5a5}
@@ -95,7 +94,7 @@ body{font-family:'Inter',sans-serif;background:var(--bg);color:var(--text);min-h
 .fb.no{background:var(--red-bg);border:1px solid var(--red-br);color:#fca5a5}
 .nav-row{display:flex;justify-content:space-between;align-items:center}
 .nav-info{font-size:.75rem;color:var(--hint)}
-.btn-nav{padding:10px 26px;background:var(--gold);border:none;border-radius:9px;color:#0a0a0f;font-family:'Inter',sans-serif;font-size:.88rem;font-weight:700;cursor:pointer;transition:all .18s}
+.btn-nav{padding:10px 26px;background:var(--gold);border:none;border-radius:9px;color:#0a0a0f;font-family:-apple-system,BlinkMacSystemFont,'Segoe UI',Roboto,system-ui,sans-serif;font-size:.88rem;font-weight:700;cursor:pointer;transition:all .18s}
 .btn-nav:hover:not(:disabled){background:var(--gold2)}
 .btn-nav:disabled{opacity:.35;cursor:default}
 
@@ -103,7 +102,7 @@ body{font-family:'Inter',sans-serif;background:var(--bg);color:var(--text);min-h
 .audio-player{background:var(--bg2);border:1px solid var(--border2);border-radius:14px;padding:1.5rem;text-align:center;margin-bottom:1.25rem}
 .audio-player-label{font-size:.68rem;font-weight:600;letter-spacing:.1em;text-transform:uppercase;color:var(--muted);margin-bottom:1rem}
 .audio-icon-wrap{margin-bottom:1.1rem}
-.btn-play{padding:12px 36px;border:none;border-radius:9px;color:#0a0a0f;font-family:'Inter',sans-serif;font-size:.92rem;font-weight:700;cursor:pointer;transition:all .2s;display:inline-flex;align-items:center;gap:8px}
+.btn-play{padding:12px 36px;border:none;border-radius:9px;color:#0a0a0f;font-family:-apple-system,BlinkMacSystemFont,'Segoe UI',Roboto,system-ui,sans-serif;font-size:.92rem;font-weight:700;cursor:pointer;transition:all .2s;display:inline-flex;align-items:center;gap:8px}
 .btn-play:hover{transform:scale(1.03)}
 .btn-play svg{width:16px;height:16px}
 .au-hint{font-size:.73rem;color:var(--hint);margin-top:.65rem}
@@ -112,7 +111,7 @@ body{font-family:'Inter',sans-serif;background:var(--bg);color:var(--text);min-h
 /* ── DASHBOARD ── */
 .cert{border-radius:18px;padding:2.25rem 1.75rem;text-align:center;margin-bottom:1.25rem;position:relative;overflow:hidden}
 .cert-label{font-size:.63rem;font-weight:600;letter-spacing:.14em;text-transform:uppercase;color:rgba(255,255,255,.45);margin-bottom:.4rem}
-.cert-code{font-family:'Playfair Display',serif;font-size:5rem;font-weight:700;line-height:1;margin:.2rem 0;text-shadow:0 0 40px currentColor}
+.cert-code{font-family:Georgia,'Times New Roman',serif;font-size:5rem;font-weight:700;line-height:1;margin:.2rem 0;text-shadow:0 0 40px currentColor}
 .cert-name{font-size:1.2rem;font-weight:600;margin-bottom:.4rem}
 .cert-desc{font-size:.83rem;color:rgba(255,255,255,.6);max-width:440px;margin:0 auto 1.25rem;line-height:1.65}
 .cert-stats{display:flex;gap:9px;justify-content:center;flex-wrap:wrap}
@@ -154,10 +153,23 @@ tbody tr:hover td{background:var(--bg3)}
 .bok{background:var(--green-bg);border:1px solid var(--green-br);color:#6ee7b7}
 .bno{background:var(--red-bg);border:1px solid var(--red-br);color:#fca5a5}
 .bottom-btns{display:flex;gap:9px;justify-content:center;flex-wrap:wrap;margin-top:.5rem}
-.btn-sm{padding:9px 22px;background:transparent;border:1px solid var(--border2);border-radius:9px;color:var(--muted);font-family:'Inter',sans-serif;font-size:.82rem;cursor:pointer;transition:all .15s}
+.btn-sm{padding:9px 22px;background:transparent;border:1px solid var(--border2);border-radius:9px;color:var(--muted);font-family:-apple-system,BlinkMacSystemFont,'Segoe UI',Roboto,system-ui,sans-serif;font-size:.82rem;cursor:pointer;transition:all .15s}
 .btn-sm:hover{color:var(--text);background:var(--bg3);border-color:var(--border3)}
 .btn-sm.p{background:var(--gold);border-color:var(--gold);color:#0a0a0f;font-weight:700}
 .btn-sm.p:hover{background:var(--gold2)}
+/* ===== Ajustes para teléfono ===== */
+@media(max-width:600px){
+  .shell{padding:0 .9rem 4rem}
+  .lv-grid{grid-template-columns:repeat(2,1fr)}
+  .mrow{grid-template-columns:repeat(2,1fr)}
+  .cgrid{grid-template-columns:1fr}
+  .cert-code{font-size:3.6rem}
+  .qtext{font-size:1.05rem}
+  .opt{padding:13px 14px;font-size:.92rem}
+  .dtable{padding:.8rem .6rem;overflow-x:auto}
+  table{font-size:.7rem;min-width:520px}
+  .fbtns{flex-wrap:wrap}
+}
 </style>
 </head>
 <body>
@@ -309,12 +321,12 @@ tbody tr:hover td{background:var(--bg3)}
     <div class="ccard">
       <div class="cc-t">Correctas vs incorrectas</div>
       <div class="dleg" id="dleg"></div>
-      <div style="position:relative;height:160px"><canvas id="donut" role="img" aria-label="Correctas vs incorrectas"></canvas></div>
+      <div style="position:relative;height:160px"><div id="donut" role="img" aria-label="Correctas vs incorrectas" style="height:100%"></div></div>
     </div>
   </div>
   <div class="ccard-full">
     <div class="cc-t">Tendencia de rendimiento</div>
-    <div style="position:relative;height:120px"><canvas id="linechart" role="img" aria-label="Tendencia"></canvas></div>
+    <div style="position:relative;height:120px"><div id="linechart" role="img" aria-label="Tendencia" style="height:100%"></div></div>
   </div>
   <div class="dtable">
     <div class="dt-hdr">
@@ -645,7 +657,22 @@ C2:[
 
 let selLvl=null,wQs=[],wQi=0,wAns=[],wAnswered=false;
 let aQs=[],aQi=0,aAns=[],aAnswered=false,aPlays=0;
-let donutI=null,lineI=null;
+/* ===== Gráficos SVG propios (sin librerías externas) ===== */
+function drawDonut(id,ok,no){
+  const el=document.getElementById(id),tot=ok+no||1,r=40,c=2*Math.PI*r,pOk=ok/tot*c;
+  el.innerHTML=`<svg viewBox="0 0 100 100" width="100%" height="100%" preserveAspectRatio="xMidYMid meet">
+  <circle cx="50" cy="50" r="${r}" fill="none" stroke="#ff5c7a" stroke-width="14"/>
+  <circle cx="50" cy="50" r="${r}" fill="none" stroke="#22c87a" stroke-width="14" stroke-dasharray="${pOk} ${c-pOk}" transform="rotate(-90 50 50)"/>
+  <text x="50" y="55" text-anchor="middle" font-size="15" font-weight="700" fill="#fff" font-family="system-ui,sans-serif">${Math.round(ok/tot*100)}%</text></svg>`;
+}
+function drawBars(id,vals,oks,line,max,col){
+  const el=document.getElementById(id),n=vals.length||1,W=300,H=100,bw=W/n;
+  let bars='',lbl='',pts=[];
+  vals.forEach((v,i)=>{const h=v/max*(H-14);bars+=`<rect x="${i*bw+bw*.15}" y="${H-12-h}" width="${bw*.7}" height="${h}" rx="1" fill="${oks[i]?'#22c87a':'#ff5c7a'}"/>`;
+    if(n<=30&&(i%Math.ceil(n/15)===0))lbl+=`<text x="${i*bw+bw/2}" y="${H-2}" text-anchor="middle" font-size="5" fill="#444460" font-family="system-ui,sans-serif">P${i+1}</text>`;});
+  line.forEach((v,i)=>pts.push((i*bw+bw/2).toFixed(1)+','+(H-12-v/max*(H-14)).toFixed(1)));
+  el.innerHTML=`<svg viewBox="0 0 ${W} ${H}" width="100%" height="100%" preserveAspectRatio="none">${bars}<polyline points="${pts.join(' ')}" fill="none" stroke="${col}" stroke-width="1.5" stroke-linejoin="round" vector-effect="non-scaling-stroke"/>${lbl}</svg>`;
+}
 const PTS=Math.round(100/30),AU_PTS=20;
 
 function show(id){document.querySelectorAll('.page').forEach(p=>p.classList.remove('on'));document.getElementById(id).classList.add('on');window.scrollTo(0,0);}
@@ -714,11 +741,9 @@ function renderDash(){
   document.getElementById('mrow').innerHTML=[{l:'Nivel',v:selLvl,s:LV_NAME[selLvl],c:col},{l:'Puntaje',v:score+'%',s:correct*PTS+' de '+(tot*PTS)+' pts',c:''},{l:'Correctas',v:correct,s:'de '+tot,c:'#22c87a'},{l:'Incorrectas',v:wrong,s:'respuestas erróneas',c:'#ff5c7a'}].map(m=>`<div class="mc"><div class="mc-l">${m.l}</div><div class="mc-v"${m.c?' style="color:'+m.c+'"':''}>${m.v}</div><div class="mc-s">${m.s}</div></div>`).join('');
   document.getElementById('qbars').innerHTML=wAns.map((r,i)=>`<div class="qbar"><div class="qbl">P${i+1}</div><div class="qbt"><div class="qbf" style="width:${r.ok?100:0}%;background:${r.ok?'#22c87a':'#ff5c7a'}"></div></div><div class="qbv" style="color:${r.ok?'#22c87a':'#ff5c7a'}">${r.ok?PTS:0}</div></div>`).join('');
   document.getElementById('dleg').innerHTML=`<span><span class="dlsq" style="background:#22c87a"></span>Correctas (${correct})</span><span><span class="dlsq" style="background:#ff5c7a"></span>Incorrectas (${wrong})</span>`;
-  if(donutI)donutI.destroy();
-  donutI=new Chart(document.getElementById('donut').getContext('2d'),{type:'doughnut',data:{labels:['Correctas','Incorrectas'],datasets:[{data:[correct,wrong],backgroundColor:['#22c87a','#ff5c7a'],borderWidth:0,hoverOffset:6}]},options:{responsive:true,maintainAspectRatio:false,cutout:'64%',plugins:{legend:{display:false}}}});
-  if(lineI)lineI.destroy();
+  drawDonut('donut',correct,wrong);
   let sum=0;const cum=wAns.map((a,i)=>{sum+=a.ok?PTS:0;return Math.round(sum/(i+1)*10)/10;});
-  lineI=new Chart(document.getElementById('linechart').getContext('2d'),{type:'bar',data:{labels:wAns.map((_,i)=>'P'+(i+1)),datasets:[{data:wAns.map(a=>a.ok?PTS:0),backgroundColor:wAns.map(a=>a.ok?'#22c87a':'#ff5c7a'),borderRadius:2,borderWidth:0},{data:cum,type:'line',borderColor:col,borderWidth:2,pointRadius:0,tension:.4,fill:false}]},options:{responsive:true,maintainAspectRatio:false,plugins:{legend:{display:false}},scales:{x:{ticks:{color:'#444460',font:{size:9}},grid:{display:false}},y:{display:false,max:PTS+2}}}});
+  drawBars('linechart',wAns.map(a=>a.ok?PTS:0),wAns.map(a=>a.ok),cum,PTS+2,col);
   document.getElementById('fok').textContent='Correctas ('+correct+')';
   document.getElementById('fno').textContent='Incorrectas ('+wrong+')';
   filt('all',document.querySelector('#pg-dash .fbtn'));
@@ -774,7 +799,7 @@ function playAudio(){
   if(!('speechSynthesis' in window)){alert('Tu navegador no soporta síntesis de voz. Usa Chrome o Edge.');return;}
   window.speechSynthesis.cancel();
   const q=aQs[aQi],utt=new SpeechSynthesisUtterance(q.text);
-  utt.lang='en-GB';utt.rate=0.88;utt.pitch=1;
+  utt.lang='en-GB';utt.rate=0.88;utt.pitch=1;utt.volume=1;
   const voices=window.speechSynthesis.getVoices();
   const eng=voices.find(v=>v.lang==='en-GB')||voices.find(v=>v.lang.startsWith('en'));
   if(eng)utt.voice=eng;
@@ -790,6 +815,10 @@ function playAudio(){
     setWave(false);
     document.querySelectorAll('#au-opts .opt').forEach(b=>b.disabled=false);
   };
+  let done=false;const fin=utt.onend;utt.onend=()=>{if(done)return;done=true;fin();};
+  utt.onerror=()=>{if(done)return;done=true;fin();document.getElementById('au-hint').textContent='No se pudo reproducir el audio en este visor. Ábrelo en Safari o Chrome para escucharlo; igual puedes responder.';};
+  /* respaldo: si el visor no avisa el fin del audio, habilitar respuestas igual */
+  setTimeout(()=>{if(!done)utt.onend();},Math.max(4000,q.text.split(' ').length*600));
   window.speechSynthesis.speak(utt);
 }
 
